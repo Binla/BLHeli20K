@@ -1,7 +1,5 @@
-Output/
+
 *.OBJ
 *.OMF
 *.LST
 MakeHex_Result.txt
-*.hex
-*.HEX
